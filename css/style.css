@@ -1,0 +1,106 @@
+body {
+    background: #0d1b2a;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    color: #fff;
+}
+
+.container {
+    background: #1b263b;
+    padding: 20px 30px;
+    border-radius: 12px;
+    width: 500px;
+    box-shadow: 0 0 10px #0005;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e0e1dd;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background: #415a77;
+    color: #fff;
+}
+
+input::placeholder {
+    color: #d1d1d1;
+}
+
+button {
+    padding: 10px 14px;
+    background: #778da9;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #526a83;
+}
+
+.danger {
+    background: #d62828;
+}
+
+.danger:hover {
+    background: #b51f1f;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #0d1b2a;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+.empty {
+    padding: 20px;
+    text-align: center;
+    opacity: 0.6;
+}
+
+
+.table-wrapper {
+         
+    overflow-y: auto;      
+    overflow-x: hidden;    
+    border-radius: 8px;
+    scrollbar-width: thin;  
+    height: 60vh;
+}
+
+.table-wrapper::-webkit-scrollbar {
+    width: 6px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: #415a77;
+    border-radius: 4px;
+}
